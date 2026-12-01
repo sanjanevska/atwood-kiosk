@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="150.0" prefWidth="105.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ImageView fx:id="foodImageView" fitHeight="105.0" fitWidth="105.0" pickOnBounds="true" preserveRatio="true" />
+      <Label fx:id="foodNameLabel" layoutX="38.0" layoutY="105.0" text="Label" />
+      <Label fx:id="foodPriceLabel" layoutX="38.0" layoutY="127.0" text="Label" />
+   </children>
+</AnchorPane>

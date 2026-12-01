@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.FirstViewController"
+      spacing="20.0" alignment="CENTER" prefWidth="400" prefHeight="300">
+
+    <HBox spacing="20">
+        <Button fx:id="EatHere" text="%eat_here" prefWidth="120"/>
+        <Button fx:id="TakeAway" text="%take_away" prefWidth="120"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Text text="%languages"/>
+        <Text fx:id="English" text="%english"/>
+        <Text text="|"/>
+        <Text fx:id="Swedish" text="%swedish"/>
+    </HBox>
+
+</VBox>

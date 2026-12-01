@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.shape.Polyline?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="408.0" prefWidth="627.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.FoodEditController">
+   <children>
+      <ScrollPane layoutY="169.0" prefHeight="230.0" prefWidth="314.0" style="-fx-background-color: #fff5f2;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0">
+         <content>
+            <VBox fx:id="IngredientVbox" alignment="CENTER" prefHeight="225.0" prefWidth="294.0" style="-fx-background-color: #fff5f2;" />
+         </content>
+      </ScrollPane>
+      <ScrollPane layoutX="300.0" layoutY="169.0" prefHeight="230.0" prefWidth="314.0" style="-fx-background-color: #fff5f2;" AnchorPane.bottomAnchor="0.0" AnchorPane.rightAnchor="0.0">
+         <content>
+            <VBox fx:id="removableIngredientVbox" prefHeight="225.0" prefWidth="294.0" style="-fx-background-color: #fff5f2;" />
+         </content></ScrollPane>
+      <ImageView fx:id="image" fitHeight="158.0" fitWidth="163.0" layoutX="233.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="239.0" AnchorPane.leftAnchor="233.0" AnchorPane.rightAnchor="231.0" AnchorPane.topAnchor="11.0" />
+      <Polyline fill="#fff5f2" layoutX="218.0" layoutY="83.0" points="-226.199951171875, 94.5999755859375, -226.199951171875, 54.600006103515625, 13.199981689453125, 54.59999084472656, 96.39996337890625, 94.59999084472656" stroke="#865666" strokeType="INSIDE" />
+      <Polyline fill="#fff5f2" layoutX="531.0" layoutY="83.0" points="104.199951171875, 94.60000610351562, 104.199951171875, 53.0, -136.80001831054688, 52.99998474121094, -218.00001525878906, 94.60000610351562" stroke="#865666" strokeType="INSIDE" />
+      <Label fx:id="labeladd" layoutX="128.0" layoutY="149.0" text="add:" textFill="#865666">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></Label>
+      <Label fx:id="labelremove" layoutX="443.0" layoutY="149.0" text="remove:" textFill="#865666">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></Label>
+      <Button fx:id="backButton" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" style="-fx-background-color: #ebcec7; -fx-background-radius: 10;" text="Back" textFill="#865666" />
+      <Button fx:id="AddToCart" layoutX="506.0" layoutY="14.0" mnemonicParsing="false" style="-fx-background-color: #ebcec7; -fx-background-radius: 10;" text="Add to cart" textFill="#865666" />
+      <Line endX="-91.49996948242188" endY="310.0" layoutX="405.0" layoutY="98.0" startX="-91.49996948242188" startY="79.60000610351562" stroke="#865666" />
+   </children>
+</AnchorPane>

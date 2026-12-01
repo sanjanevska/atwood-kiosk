@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="86.0" prefWidth="283.0" style="-fx-background-color: white; -fx-border-color: #efcec7;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.IngredientEditController">
+   <children>
+      <ImageView fx:id="ingredientImage" fitHeight="84.0" fitWidth="83.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="199.0" AnchorPane.topAnchor="0.0" />
+      <Label fx:id="IngredientLabel" layoutX="102.0" layoutY="33.0" text="Label" textFill="#865666" />
+      <Label fx:id="additionalPriceLabel" layoutX="231.0" layoutY="60.0" text="Label" textFill="#865666">
+         <font>
+            <Font size="10.0" />
+         </font>
+      </Label>
+      <MenuButton fx:id="quantityoptions" layoutX="218.0" layoutY="26.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="50.0" style="-fx-background-color: #efcec7;" text="qty" textFill="#865666" />
+   </children>
+</AnchorPane>

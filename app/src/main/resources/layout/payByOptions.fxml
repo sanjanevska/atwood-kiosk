@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.payByOptionsController">
+   <children>
+      <AnchorPane layoutX="104.0" layoutY="50.0" prefHeight="300.0" prefWidth="392.0" style="-fx-border-color: #ebcec7; -fx-background-color: #fff5f2;">
+         <children>
+            <ImageView fitHeight="290.0" fitWidth="186.0" layoutX="6.0" layoutY="5.0">
+               <image>
+                  <Image url="@../images/payByCard3.jpg" />
+               </image>
+            </ImageView>
+            <Pane layoutX="6.0" layoutY="5.0" prefHeight="290.0" prefWidth="187.0" style="-fx-border-color: #ebcec7;" />
+            <ImageView fitHeight="290.0" fitWidth="186.0" layoutX="199.0" layoutY="5.0" preserveRatio="true">
+               <image>
+                  <Image url="@../images/payAtRegister2.jpg" />
+               </image>
+            </ImageView>
+            <Pane layoutX="199.0" layoutY="4.0" prefHeight="290.0" prefWidth="187.0" style="-fx-border-color: #ebcec7;" />
+            <Button fx:id="payByCard" layoutX="37.0" layoutY="197.0" mnemonicParsing="false" onAction="#PayByCard" prefHeight="52.0" prefWidth="110.0" style="-fx-background-color: #ebcec7; -fx-background-radius: 10;" text="Pay By Card" textFill="#865666" />
+            <Button fx:id="payAtRegister" layoutX="231.0" layoutY="197.0" mnemonicParsing="false" onAction="#PayAtRegister" prefHeight="52.0" prefWidth="110.0" style="-fx-background-color: #ebcec7; -fx-background-radius: 10;" text="Pay At Register" textFill="#865666" />
+         </children>
+      </AnchorPane>
+      <Button fx:id="backbutton" layoutX="25.0" layoutY="24.0" mnemonicParsing="false" onAction="#handleBackButton" prefHeight="52.0" prefWidth="52.0" style="-fx-background-color: #ebcec7; -fx-border-radius: 10; -fx-background-radius: 10;" text="&lt;" textFill="#865666" />
+   </children>
+   <padding>
+      <Insets bottom="55.0" left="110.0" right="110.0" top="55.0" />
+   </padding>
+</AnchorPane>

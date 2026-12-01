@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.AdminSaleAdd">
+   <children>
+      <Label layoutX="229.0" layoutY="24.0" text="Add Item To Sale:" textFill="#865666">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="price" layoutX="224.0" layoutY="226.0" promptText="00.00" style="-fx-background-color: #fff5f2; -fx-border-color: #865666;" />
+      <Button fx:id="back" layoutX="37.0" layoutY="25.0" mnemonicParsing="false" onAction="#backtoadminpanel" style="-fx-background-color: #ebcec7;" text="Back" textFill="#865666" />
+      <Button fx:id="add" layoutX="280.0" layoutY="332.0" mnemonicParsing="false" onAction="#addingredienttokiosk" style="-fx-background-color: #ebcec7;" text="Add" textFill="#865666" />
+      <Label layoutX="133.0" layoutY="231.0" text="Sale Price" textFill="#865666" />
+      <MenuButton fx:id="menuButton" layoutX="210.0" layoutY="72.0" mnemonicParsing="false" style="-fx-background-color: #efcec7;" text="Choose Item From All Items" textFill="#865666" />
+      <ImageView fx:id="lab" fitHeight="79.0" fitWidth="79.0" layoutX="184.0" layoutY="118.0" pickOnBounds="true" preserveRatio="true" />
+      <Label fx:id="FoodItemName" layoutX="280.0" layoutY="118.0" />
+      <Label fx:id="CurrentPrice" layoutX="280.0" layoutY="149.0" />
+   </children>
+</AnchorPane>

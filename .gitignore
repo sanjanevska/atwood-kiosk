@@ -1,0 +1,18 @@
+# Gradle / IDE
+.gradle/
+.idea/
+.vscode/
+/build/
+/app/build/
+bin/
+
+# OS files
+.DS_Store
+
+# Logs and JVM crash dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# Local environment
+.env

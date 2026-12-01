@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.AdminFoodEditController">
+
+    <children>
+
+        <!-- Title -->
+        <Label layoutX="210.0" layoutY="24.0" text="Edit/Delete Food Item:" textFill="#865666">
+            <font>
+                <Font size="18.0" />
+            </font>
+        </Label>
+
+        <!-- Name -->
+        <Label layoutX="45.0" layoutY="127.0" text="Name" textFill="#865666" />
+        <TextField fx:id="pname" layoutX="136.0" layoutY="123.0" promptText="e.g. Pizza" style="-fx-background-color: #fff5f2; -fx-border-color: #865666;" />
+
+        <!-- Price -->
+        <Label layoutX="44.0" layoutY="179.0" text="Price" textFill="#865666" />
+        <TextField fx:id="pprice" layoutX="136.0" layoutY="174.0" promptText="00.00" style="-fx-background-color: #fff5f2; -fx-border-color: #865666;" />
+
+        <!-- Image -->
+        <Label layoutX="44.0" layoutY="205.0" text="Image" textFill="#865666" />
+        <TextField fx:id="pimage" layoutX="136.0" layoutY="200.0" promptText="/images/item.png" style="-fx-background-color: #fff5f2; -fx-border-color: #865666;" />
+
+        <!-- Description -->
+        <Label layoutX="41.0" layoutY="254.0" text="Swe Description" textFill="#865666" />
+        <TextField fx:id="sdescription" layoutX="136.0" layoutY="249.0" promptText="swedish describtion" style="-fx-background-color: #fff5f2; -fx-border-color: #865666;" />
+
+        <!-- Is Main -->
+        <Label layoutX="41.0" layoutY="280.0" text="Is Main?" textFill="#865666" />
+        <TextField fx:id="pismain" layoutX="136.0" layoutY="275.0" promptText="true/false" style="-fx-background-color: #fff5f2; -fx-border-color: #865666;" />
+
+        <!-- Is Editable -->
+        <Label layoutX="41.0" layoutY="306.0" text="Is Editable?" textFill="#865666" />
+        <TextField fx:id="pisedit" layoutX="136.0" layoutY="301.0" promptText="true/false" style="-fx-background-color: #fff5f2; -fx-border-color: #865666;" />
+
+        <!-- Buttons -->
+        <Button fx:id="back" layoutX="37.0" layoutY="25.0" onAction="#backtoadminpanel" style="-fx-background-color: #ebcec7;" text="Back" textFill="#865666" />
+
+        <Button fx:id="update" layoutX="184.0" layoutY="357.0" onAction="#updateItem" style="-fx-background-color: #ebcec7;" text="Update" textFill="#865666" />
+
+        <Button fx:id="delete" layoutX="364.0" layoutY="357.0" onAction="#removeItemFromDatabase" style="-fx-background-color: #ebcec7;" text="Delete" textFill="#865666" />
+      <MenuButton fx:id="PickFoodItem" layoutX="136.0" layoutY="87.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="151.0" style="-fx-background-color: #efcec7;" text="pick Food Item" textFill="#865666" />
+      <TextField fx:id="sname" layoutX="136.0" layoutY="148.0" promptText="e.g. Pizza" style="-fx-background-color: #fff5f2; -fx-border-color: #865666;" />
+      <TextField fx:id="pdescription" layoutX="136.0" layoutY="226.0" promptText="Item description" style="-fx-background-color: #fff5f2; -fx-border-color: #865666;" />
+      <Label layoutX="41.0" layoutY="231.0" text="Description" textFill="#865666" />
+      <Label layoutX="47.0" layoutY="153.0" text="Swe Name" textFill="#865666" />
+      <Button fx:id="pickingredients" layoutX="414.0" layoutY="124.0" mnemonicParsing="false" onAction="#pickingredients" style="-fx-background-color: #efcec7;" text="Pick Ingredients" textFill="#865666" />
+      <Label layoutX="433.0" layoutY="91.0" text="Ingredients:" textFill="#865666" />
+
+    </children>
+</AnchorPane>

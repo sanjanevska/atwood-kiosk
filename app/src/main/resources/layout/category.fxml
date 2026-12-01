@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="74.0" prefWidth="74.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.categoryscenecontroller">
+   <children>
+      <ImageView fx:id="categoryimage" fitHeight="54.0" fitWidth="54.0" layoutX="10.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="18.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="2.0" />
+      <Label fx:id="categoryname" layoutX="23.0" layoutY="51.0" text="Label" AnchorPane.bottomAnchor="2.0" AnchorPane.leftAnchor="23.0" AnchorPane.rightAnchor="22.799999999999997" AnchorPane.topAnchor="54.0" />
+   </children>
+</AnchorPane>
