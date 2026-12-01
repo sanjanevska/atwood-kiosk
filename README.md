@@ -34,7 +34,7 @@ The demo admin account is defined in `sql/insert_data.sql`.
 
 ## Team
 
-University group project. Contributors: _add names and GitHub links_
+University group project. Contributors: Sanja Janevska, Kaj Gülzau, Farida Atayee, Amelia Gruzlewska, Manya Mirzaei, Fatima Zehra Sirma. 
 
 ---
 
